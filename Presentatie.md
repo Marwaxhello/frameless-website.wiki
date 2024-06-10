@@ -30,3 +30,7 @@ Bronnen:
 * https://www.globalorange.nl/kennis/hoe-maak-je-een-product-waar-jouw-eindgebruikers-echt-van-gaan-houden
 * https://www.eur.nl/erasmusacademie/nieuws/design-thinking-de-behoefte-van-gebruikers-centraal
 * https://www.universiteitleiden.nl/onderzoek/onderzoeksprojecten/rechtsgeleerdheid/gebruikersgroepen
+
+#### Figma tokens
+
+Ik heb benadrukt dat alles in mijn ontwerp is gebaseerd op design tokens en dat elke aanpassing die ik maak, wordt beheerd in het JSON-bestand. Mijn code staat vrijwel geen hardcoding toe, maar maakt in plaats daarvan voornamelijk gebruik van CSS-variabelen om consistentie en flexibiliteit te waarborgen.
