@@ -29,3 +29,4 @@ Bronnen:
 * https://www.pianoo.nl/nl/stappenplan-behoefteanalyse
 * https://www.globalorange.nl/kennis/hoe-maak-je-een-product-waar-jouw-eindgebruikers-echt-van-gaan-houden
 * https://www.eur.nl/erasmusacademie/nieuws/design-thinking-de-behoefte-van-gebruikers-centraal
+* https://www.universiteitleiden.nl/onderzoek/onderzoeksprojecten/rechtsgeleerdheid/gebruikersgroepen
