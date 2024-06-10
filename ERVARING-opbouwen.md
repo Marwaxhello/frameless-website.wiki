@@ -17,4 +17,21 @@
 
 ### Geleerde Commandos
 
-commando's geleerd
+1. `git cherry-pick` is een Git-commando dat wordt gebruikt om specifieke commits van één branch naar een andere te kopiëren. Het kan handig zijn wanneer je slechts enkele specifieke wijzigingen van een branch wilt overnemen zonder de volledige branch samen te voegen.
+
+```
+git cherry-pick <commit-hash>
+```
+
+Hierbij vervang je `<commit-hash>` door de hash van de commit die je wilt overnemen. Dit commando zal de wijzigingen van die specifieke commit toepassen op de huidige branch waarop je je bevindt.
+
+
+Dit zal de wijzigingen van de commit met hash `---` toepassen op de huidige branch.
+
+2. Git-commando `fixup` wordt vaak gebruikt in combinatie met interactieve rebase om eerdere commits te combineren of te corrigeren. Wanneer je een commit wilt maken die de wijzigingen van een eerdere commit corrigeert, kun je `fixup` gebruiken om dit te doen zonder de commitberichten opnieuw te hoeven schrijven.
+
+```
+git commit --fixup <commit-hash>
+```
+
+Dit commando maakt een "fixup commit" aan voor de opgegeven commit-hash. Wanneer je later een interactieve rebase uitvoert en je commits samenvoegt, zullen de fixup commits worden samengevoegd met hun doelcommit, waardoor de wijzigingen van de fixup commit worden toegepast op de doelcommit. Dit helpt bij het schoon houden van de commitgeschiedenis door onnodige commits te verminderen.
