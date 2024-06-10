@@ -14,6 +14,7 @@
 
 <img width="323" alt="Screenshot 2024-06-10 at 12 28 19" src="https://github.com/Marwaxhello/frameless-website/assets/112861555/bd640dd9-1ad0-47e0-980d-76ce8941fe24">
 
+Ik heb veel geleerd over CSS grids, animaties en andere geavanceerde technieken, maar helaas kon ik deze kennis niet direct toepassen in mijn code. Dit kwam doordat ik plotseling andere werkplannen kreeg die niets te maken hadden met de lessen die ik had gevolgd. Hoewel het teleurstellend was dat ik mijn nieuwe vaardigheden niet meteen kon gebruiken, ben ik nog steeds dankbaar voor de kennis die ik heb opgedaan en ben ik van plan deze in de toekomst toe te passen wanneer de mogelijkheid zich voordoet.
 
 ### Geleerde Commandos
 
