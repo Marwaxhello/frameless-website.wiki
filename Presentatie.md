@@ -12,3 +12,20 @@ Tessa had toen een uitnodiging gestuurd.
 
 ### Onderzoek
 
+Frameless eindgebruikers gaan kijken naar de projecten waaraan Frameless heeft gewerkt en meer ontdekken over de diversiteit van diensten en projecten die Frameless biedt.
+
+* Overzicht en Begrijpelijkheid: Gebruikers willen snel en gemakkelijk begrijpen wat elk card item vertegenwoordigt. Een overzichtelijke presentatie van informatie op de kaarten en duidelijke titels en beschrijvingen helpen hierbij.
+
+* Visuele Aantrekkelijkheid: Visuele elementen zoals afbeeldingen of pictogrammen op de kaarten trekken de aandacht van gebruikers en maken de content aantrekkelijker. Een consistent ontwerp met aandacht voor kleuren, typografie en lay-out draagt bij aan een aantrekkelijke presentatie.
+
+* Interactiviteit: Gebruikers willen mogelijk kunnen interageren met de card componenten, bijvoorbeeld door erop te klikken om meer details te bekijken of om acties uit te voeren, zoals het toevoegen van items aan een winkelwagentje of het delen op sociale media.
+
+* Responsiviteit: De card component moet goed functioneren op verschillende schermformaten en apparaten, van desktopcomputers tot smartphones en tablets. Het ontwerp moet zich aanpassen aan verschillende schermgroottes zonder afbreuk te doen aan de bruikbaarheid of leesbaarheid.
+
+* Toegankelijkheid: Het is belangrijk dat de card component toegankelijk is voor alle gebruikers, inclusief mensen met beperkingen zoals visuele of motorische handicaps. Het gebruik van semantische HTML, het bieden van alternatieve tekst voor afbeeldingen en het zorgen voor toetsenbordnavigatie zijn enkele manieren om de toegankelijkheid te verbeteren.
+
+
+Bronnen: 
+* https://www.pianoo.nl/nl/stappenplan-behoefteanalyse
+* https://www.globalorange.nl/kennis/hoe-maak-je-een-product-waar-jouw-eindgebruikers-echt-van-gaan-houden
+* https://www.eur.nl/erasmusacademie/nieuws/design-thinking-de-behoefte-van-gebruikers-centraal
