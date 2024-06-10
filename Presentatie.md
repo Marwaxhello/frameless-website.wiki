@@ -34,3 +34,7 @@ Bronnen:
 #### Figma tokens
 
 Ik heb benadrukt dat alles in mijn ontwerp is gebaseerd op design tokens en dat elke aanpassing die ik maak, wordt beheerd in het JSON-bestand. Mijn code staat vrijwel geen hardcoding toe, maar maakt in plaats daarvan voornamelijk gebruik van CSS-variabelen om consistentie en flexibiliteit te waarborgen.
+
+#### Feedback
+
+We ontvingen alleen maar positieve feedback van onze collega's, die de uitstraling prezen en ons werk als goed begrepen bestempelden.
